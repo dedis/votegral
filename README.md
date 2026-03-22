@@ -1,9 +1,18 @@
 # Votegral w/ TRIP Registration
 
-This repository contains the reference implementation and simulation framework for 
-Votegral, an end-to-end verifiable, coercion-resistant, and linear-time voting 
-system. TRIP is a verifiable, coercion-resistant in-person registration system
-that Votegral uses to issue credentials to eligible voters.
+This repository contains the reference implementation and simulation framework for
+Votegral, an end-to-end verifiable, coercion-resistant online voting system.
+Votegral has two components: TRIP and VLT.
+TRIP is a verifiable, coercion-resistant, in-person registration system
+that issues voters real and indistinguishable fake credentials on paper, without trusted hardware.
+VLT is a tallying scheme that constrains ballots to registrar-issued credentials,
+enabling linear-time filtering of fake ballots.
+
+Votegral is described more completely in the following publications:
+
+- [Votegral: Towards Usable, End-to-End Verifiable, Coercion-Resistant Online Voting](https://infoscience.epfl.ch/entities/publication/eacaf785-527d-4fdf-95bc-5b025c9de961) (PhD thesis, EPFL, 2025)
+- [TRIP: Coercion-resistant Registration for E-Voting with Verifiability and Usability in Votegral](https://dl.acm.org/doi/10.1145/3731569.3764837) ([SOSP 2025](https://sigops.org/s/conferences/sosp/2025/))
+- [E-Vote Your Conscience: Perceptions of Coercion and Vote Buying, and the Usability of Fake Credentials in Online Voting](https://ieeexplore.ieee.org/document/10646842/) ([IEEE S&P 2024](https://sp2024.ieee-security.org/))
 
 
 The simulation models the entire lifecycle of a voter's interaction, 
